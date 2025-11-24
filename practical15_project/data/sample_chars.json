@@ -1,0 +1,36 @@
+{
+  "characters": [
+    {
+      "id": "1",
+      "name": "Aric",
+      "race": "Human",
+      "class": "Swordsman",
+      "level": 3,
+      "stats": {
+        "health": 120,
+        "damage": 22,
+        "armor": 4,
+        "resist": 0.05,
+        "speed": 110
+      },
+      "image": "https://example.com/aric.png",
+      "notes": "Brave swordsman"
+    },
+    {
+      "id": "2",
+      "name": "Mira",
+      "race": "Elf",
+      "class": "Mage",
+      "level": 3,
+      "stats": {
+        "health": 80,
+        "damage": 28,
+        "armor": 1,
+        "resist": 0.12,
+        "speed": 100
+      },
+      "image": "https://example.com/mira.png",
+      "notes": "Powerful mage"
+    }
+  ]
+}
